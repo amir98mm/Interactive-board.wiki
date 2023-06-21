@@ -35,6 +35,6 @@ The board will show you a random way of lighting up the LEDs with different colo
 * You can switch between the two games at any time.
 * If you want to restart the game, use the switch button to select the same game again.
 
-ENJOY OUR INTERACTIVE BOARD ! 😄 
+# ENJOY OUR INTERACTIVE BOARD ! 😄 
 
 
