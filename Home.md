@@ -1,1 +1,0 @@
-This instruction will guide you to use the Interactive Board Game available on the board. Please read the instructions carefully before getting started.
