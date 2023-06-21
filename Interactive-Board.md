@@ -5,6 +5,9 @@ This instruction will guide you to use the Interactive Board Game available on t
 * To power off the board, press the OFF button at the bottom of the board.
 
 # Game 1 :
+
+![image](https://github.com/amir98mm/Interactive-board/assets/75622732/179db67a-de8c-4ae8-ab19-21a93d2d94f4)
+
 ## Objective:
 The board will light up a sequence of LEDs, and you must repeat the same sequence.
 ## Steps:
@@ -14,7 +17,10 @@ The board will light up a sequence of LEDs, and you must repeat the same sequenc
 4.	If you repeated the sequence correctly, you will hear a success sound, and the game will progressively increase the length of the sequence with each successful round.
 5.	Otherwise you will hear a fail sound and start again.
 
-#Game 2 : 
+# Game 2 : 
+
+![image](https://github.com/amir98mm/Interactive-board/assets/75622732/a4caf82c-3270-49c3-9584-d102a98a9850)
+
 ## Objective:
 The board will show you a random way of lighting up the LEDs with different colors, and after the speaker announces a color, you must 
 ## Steps:
@@ -28,5 +34,7 @@ The board will show you a random way of lighting up the LEDs with different colo
 #Notes:
 *You can switch between the two games at any time.
 *If you want to restart the game, use the switch button to select the same game again.
+
+ENJOY OUR INTERACTIVE BOARD ! 😄 
 
 
