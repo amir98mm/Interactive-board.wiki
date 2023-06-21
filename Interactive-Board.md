@@ -31,9 +31,9 @@ The board will show you a random way of lighting up the LEDs with different colo
 5.	If you match the colors correctly, you will hear a success sound, the game will progressively decrease the time of showing the LEDs of the sequence with each successful round.
 6.	 Otherwise you will hear a fail sound and start again.
 
-#Notes:
-*You can switch between the two games at any time.
-*If you want to restart the game, use the switch button to select the same game again.
+# Notes:
+* You can switch between the two games at any time.
+* If you want to restart the game, use the switch button to select the same game again.
 
 ENJOY OUR INTERACTIVE BOARD ! 😄 
 
